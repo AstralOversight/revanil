@@ -101,7 +101,7 @@ public interface ArmorMaterialsMixin {
                 createDefenseMap(Material.Defense.NETHERITE),
                 Material.Enchant.NETHERITE,
                 SoundEvents.ARMOR_EQUIP_NETHERITE,
-                3.0F, 0.1F,
+                2.0F, 0.1F,
                 ItemTags.REPAIRS_NETHERITE_ARMOR,
                 EquipmentAssets.NETHERITE);
     }
