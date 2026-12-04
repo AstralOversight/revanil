@@ -11,6 +11,7 @@ public class Material {
         public static int GOLD = 10;
         public static int DIAMOND = 32;
         public static int NETHERITE = 28;
+        public static int SOUL_STEEL = 26;
         public static int TURTLE = 8;
         public static int ARMADILLO = 4;
     }
@@ -22,6 +23,7 @@ public class Material {
         public static int GOLD = 3;
         public static int DIAMOND = 4;
         public static int NETHERITE = 5;
+        public static int SOUL_STEEL = 4;
         public static int TURTLE = 3;
         public static int ARMADILLO = 3;
     }
@@ -35,6 +37,7 @@ public class Material {
         public static int GOLD = 25;
         public static int DIAMOND = 10;
         public static int NETHERITE = 15;
+        public static int SOUL_STEEL = 20;
         public static int TURTLE = 9;
         public static int ARMADILLO = 10;
     }

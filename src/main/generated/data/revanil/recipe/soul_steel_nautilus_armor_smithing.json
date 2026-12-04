@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#revanil:soul_steel_tool_materials",
+  "base": "minecraft:copper_nautilus_armor",
+  "result": {
+    "id": "revanil:soul_steel_nautilus_armor"
+  },
+  "template": "revanil:soul_steel_upgrade_smithing_template"
+}

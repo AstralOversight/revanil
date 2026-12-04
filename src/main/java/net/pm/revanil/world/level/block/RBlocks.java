@@ -15,6 +15,8 @@ public class RBlocks {
     public static final Block MALACHITE_BLOCK = register(RBlockItemIds.MALACHITE_BLOCK, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.GRANITE).mapColor(MapColor.COLOR_GREEN));
     public static final Block HEMATITE_BLOCK = register(RBlockItemIds.HEMATITE_BLOCK, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ANDESITE).mapColor(MapColor.COLOR_GRAY));
 
+    public static final Block SOUL_STEEL_BLOCK = register(RBlockItemIds.SOUL_STEEL_BLOCK, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).mapColor(MapColor.COLOR_GRAY)); // make unique-er
+
     private static Block register(BlockItemId blockId, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
         //block
         Block block = blockFactory.apply(properties.setId(blockId.block()));

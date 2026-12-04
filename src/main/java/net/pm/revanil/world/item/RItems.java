@@ -24,10 +24,28 @@ public class RItems {
     public static final Item IRON_UPGRADE_SMITHING_TEMPLATE = registerItem(RItemIds.IRON_UPGRADE_SMITHING_TEMPLATE, SmithingTemplateItems::createIronUpgrade, new Item.Properties());
     public static final Item GOLD_UPGRADE_SMITHING_TEMPLATE = registerItem(RItemIds.GOLD_UPGRADE_SMITHING_TEMPLATE, SmithingTemplateItems::createGoldUpgrade, new Item.Properties());
     public static final Item DIAMOND_UPGRADE_SMITHING_TEMPLATE = registerItem(RItemIds.DIAMOND_UPGRADE_SMITHING_TEMPLATE, SmithingTemplateItems::createDiamondUpgrade, new Item.Properties());
+    public static final Item SOUL_STEEL_UPGRADE_SMITHING_TEMPLATE = registerItem(RItemIds.SOUL_STEEL_UPGRADE_SMITHING_TEMPLATE, SmithingTemplateItems::createDiamondUpgrade, new Item.Properties());
+
     public static final Item MALACHITE_BLOCK = registerBlock(RBlockItemIds.MALACHITE_BLOCK, RBlocks.MALACHITE_BLOCK);
     public static final Item MALACHITE_CHUNK = registerItem(RItemIds.MALACHITE_CHUNK, Item::new, new Item.Properties());
     public static final Item HEMATITE_BLOCK = registerBlock(RBlockItemIds.HEMATITE_BLOCK, RBlocks.HEMATITE_BLOCK);
     public static final Item HEMATITE_CHUNK = registerItem(RItemIds.HEMATITE_CHUNK, Item::new, new Item.Properties());
+
+    public static final Item SOUL_STEEL_INGOT = registerItem(RItemIds.SOUL_STEEL_INGOT, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_NUGGET = registerItem(RItemIds.SOUL_STEEL_NUGGET, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_BLOCK = registerBlock(RBlockItemIds.SOUL_STEEL_BLOCK, RBlocks.SOUL_STEEL_BLOCK);
+    public static final Item SOUL_STEEL_AXE = registerItem(RItemIds.SOUL_STEEL_AXE, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_HOE = registerItem(RItemIds.SOUL_STEEL_HOE, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_PICKAXE = registerItem(RItemIds.SOUL_STEEL_PICKAXE, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_SHOVEL = registerItem(RItemIds.SOUL_STEEL_SHOVEL, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_SWORD = registerItem(RItemIds.SOUL_STEEL_SWORD, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_SPEAR = registerItem(RItemIds.SOUL_STEEL_SPEAR, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_HELMET = registerItem(RItemIds.SOUL_STEEL_HELMET, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_CHESTPLATE = registerItem(RItemIds.SOUL_STEEL_CHESTPLATE, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_LEGGINGS = registerItem(RItemIds.SOUL_STEEL_LEGGINGS, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_BOOTS = registerItem(RItemIds.SOUL_STEEL_BOOTS, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_HORSE_ARMOR = registerItem(RItemIds.SOUL_STEEL_HORSE_ARMOR, Item::new, new Item.Properties());
+    public static final Item SOUL_STEEL_NAUTILUS_ARMOR = registerItem(RItemIds.SOUL_STEEL_NAUTILUS_ARMOR, Item::new, new Item.Properties());
 
     private static Item registerItem(final ResourceKey<Item> id, final Function<Item.Properties, Item> itemFactory, final Item.Properties properties) {
         Item item = itemFactory.apply(properties.setId(id));

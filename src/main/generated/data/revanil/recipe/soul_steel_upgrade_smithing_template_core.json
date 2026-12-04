@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "revanil:soul_steel_upgrade_smithing_template",
+  "key": {
+    "M": "revanil:soul_steel_ingot",
+    "O": "minecraft:copper_ingot",
+    "X": "revanil:soul_steel_block"
+  },
+  "pattern": [
+    "OMO",
+    "MXM",
+    "OMO"
+  ],
+  "result": {
+    "id": "revanil:soul_steel_upgrade_smithing_template"
+  }
+}

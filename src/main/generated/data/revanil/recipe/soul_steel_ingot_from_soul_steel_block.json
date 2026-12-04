@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "soul_steel_ingot",
+  "ingredients": [
+    "revanil:soul_steel_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "revanil:soul_steel_ingot"
+  }
+}

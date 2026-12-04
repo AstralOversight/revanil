@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredient": [
+    "revanil:soul_steel_axe",
+    "revanil:soul_steel_hoe",
+    "revanil:soul_steel_pickaxe",
+    "revanil:soul_steel_shovel",
+    "revanil:soul_steel_sword",
+    "revanil:soul_steel_spear",
+    "revanil:soul_steel_helmet",
+    "revanil:soul_steel_chestplate",
+    "revanil:soul_steel_leggings",
+    "revanil:soul_steel_boots",
+    "revanil:soul_steel_horse_armor",
+    "revanil:soul_steel_nautilus_armor"
+  ],
+  "result": {
+    "id": "revanil:soul_steel_ingot"
+  }
+}

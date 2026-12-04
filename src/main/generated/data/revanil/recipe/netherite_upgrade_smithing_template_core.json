@@ -3,9 +3,9 @@
   "category": "equipment",
   "group": "minecraft:netherite_upgrade_smithing_template",
   "key": {
-    "M": "minecraft:netherite_scrap",
+    "M": "minecraft:netherite_ingot",
     "O": "minecraft:gold_ingot",
-    "X": "minecraft:netherite_ingot"
+    "X": "minecraft:netherite_block"
   },
   "pattern": [
     "OMO",

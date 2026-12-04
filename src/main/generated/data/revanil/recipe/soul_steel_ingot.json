@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "E": "minecraft:echo_shard",
+    "I": "minecraft:iron_ingot",
+    "Q": "minecraft:quartz"
+  },
+  "pattern": [
+    "IQI",
+    "QEQ",
+    "IQI"
+  ],
+  "result": {
+    "id": "revanil:soul_steel_ingot"
+  }
+}

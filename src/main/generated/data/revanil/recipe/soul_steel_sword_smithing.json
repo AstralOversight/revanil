@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#revanil:soul_steel_tool_materials",
+  "base": "minecraft:copper_sword",
+  "result": {
+    "id": "revanil:soul_steel_sword"
+  },
+  "template": "revanil:soul_steel_upgrade_smithing_template"
+}

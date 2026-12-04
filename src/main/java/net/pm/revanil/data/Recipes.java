@@ -35,6 +35,7 @@ public class Recipes extends FabricRecipeProvider {
     static final Map<Item, Item> GOLD_UPGRADE = new LinkedHashMap<>();
     static final Map<Item, Item> DIAMOND_UPGRADE = new LinkedHashMap<>();
     static final Map<Item, Item> NETHERITE_UPGRADE = new LinkedHashMap<>();
+    static final Map<Item, Item> SOUL_STEEL_UPGRADE = new LinkedHashMap<>();
     public static void mapUpgrades() {
         IRON_UPGRADE.put(Items.WOODEN_AXE, Items.IRON_AXE);
         IRON_UPGRADE.put(Items.WOODEN_HOE, Items.IRON_HOE);
@@ -84,6 +85,18 @@ public class Recipes extends FabricRecipeProvider {
         NETHERITE_UPGRADE.put(Items.GOLDEN_BOOTS, Items.NETHERITE_BOOTS);
         NETHERITE_UPGRADE.put(Items.GOLDEN_HORSE_ARMOR, Items.NETHERITE_HORSE_ARMOR);
         NETHERITE_UPGRADE.put(Items.GOLDEN_NAUTILUS_ARMOR, Items.NETHERITE_NAUTILUS_ARMOR);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_AXE, RItems.SOUL_STEEL_AXE);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_HOE, RItems.SOUL_STEEL_HOE);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_PICKAXE, RItems.SOUL_STEEL_PICKAXE);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_SHOVEL, RItems.SOUL_STEEL_SHOVEL);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_SWORD, RItems.SOUL_STEEL_SWORD);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_SPEAR, RItems.SOUL_STEEL_SPEAR);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_HELMET, RItems.SOUL_STEEL_HELMET);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_CHESTPLATE, RItems.SOUL_STEEL_CHESTPLATE);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_LEGGINGS, RItems.SOUL_STEEL_LEGGINGS);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_BOOTS, RItems.SOUL_STEEL_BOOTS);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_HORSE_ARMOR, RItems.SOUL_STEEL_HORSE_ARMOR);
+        SOUL_STEEL_UPGRADE.put(Items.COPPER_NAUTILUS_ARMOR, RItems.SOUL_STEEL_NAUTILUS_ARMOR);
     }
 
     @Override
@@ -96,7 +109,8 @@ public class Recipes extends FabricRecipeProvider {
                 genUpgradeTemplate(RItems.GOLD_UPGRADE_SMITHING_TEMPLATE, Items.GOLD_INGOT, Blocks.GOLD_BLOCK.asItem(), Items.LEATHER);
                 genUpgradeTemplate(RItems.DIAMOND_UPGRADE_SMITHING_TEMPLATE, Items.DIAMOND, Blocks.DIAMOND_BLOCK.asItem(), Items.IRON_INGOT);
                 //TODO: Probably change this recipe later
-                genUpgradeTemplate(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE, Items.NETHERITE_SCRAP, Items.NETHERITE_INGOT, Items.GOLD_INGOT);
+                genUpgradeTemplate(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE, Items.NETHERITE_INGOT, Blocks.NETHERITE_BLOCK.asItem(), Items.GOLD_INGOT);
+                genUpgradeTemplate(RItems.SOUL_STEEL_UPGRADE_SMITHING_TEMPLATE, RItems.SOUL_STEEL_INGOT, RBlocks.SOUL_STEEL_BLOCK.asItem(), Items.COPPER_INGOT);
 
                 //Upgrade template usages & new recycling
                 mapUpgrades();
@@ -104,6 +118,7 @@ public class Recipes extends FabricRecipeProvider {
                 genSmithing(RItems.GOLD_UPGRADE_SMITHING_TEMPLATE, GOLD_UPGRADE, net.minecraft.tags.ItemTags.GOLD_TOOL_MATERIALS, Items.GOLD_INGOT, true);
                 genSmithing(RItems.DIAMOND_UPGRADE_SMITHING_TEMPLATE, DIAMOND_UPGRADE, ItemTags.DIAMOND_TOOL_MATERIALS, Items.DIAMOND, false);
                 genSmithing(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE, NETHERITE_UPGRADE, ItemTags.NETHERITE_TOOL_MATERIALS, Items.NETHERITE_INGOT, true);
+                genSmithing(RItems.SOUL_STEEL_UPGRADE_SMITHING_TEMPLATE, SOUL_STEEL_UPGRADE, RItemTags.SOUL_STEEL_TOOL_MATERIALS, RItems.SOUL_STEEL_INGOT, true);
 
                 // Copper Horse & Nautilus Armour
                 shaped(RecipeCategory.TOOLS, Items.COPPER_HORSE_ARMOR)
@@ -127,6 +142,41 @@ public class Recipes extends FabricRecipeProvider {
 
                 malachite();
                 hematite();
+
+                shaped(RecipeCategory.MISC, RItems.SOUL_STEEL_INGOT)
+                        .pattern("IQI")
+                        .pattern("QEQ")
+                        .pattern("IQI")
+                        .define('I', Items.IRON_INGOT)
+                        .define('Q', Items.QUARTZ)
+                        .define('E', Items.ECHO_SHARD)
+                        .unlockedBy("has_material", has(Items.ECHO_SHARD))
+                        .save(output);
+
+                shaped(RecipeCategory.MISC, RItems.SOUL_STEEL_INGOT)
+                        .group("soul_steel_ingot")
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .define('S', RItems.SOUL_STEEL_NUGGET)
+                        .unlockedBy("has_material", has(RItems.SOUL_STEEL_INGOT))
+                        .save(output, getSimpleRecipeName(RItems.SOUL_STEEL_INGOT) + "_from_" + getSimpleRecipeName(RItems.SOUL_STEEL_NUGGET));
+                shaped(RecipeCategory.MISC, RBlocks.SOUL_STEEL_BLOCK)
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .pattern("SSS")
+                        .define('S', RItems.SOUL_STEEL_INGOT)
+                        .unlockedBy("has_material", has(RItems.SOUL_STEEL_INGOT))
+                        .save(output);
+                shapeless(RecipeCategory.MISC, RItems.SOUL_STEEL_NUGGET, 9)
+                        .requires(RItems.SOUL_STEEL_INGOT)
+                        .unlockedBy("has_material", has(RItems.SOUL_STEEL_INGOT))
+                        .save(output);
+                shapeless(RecipeCategory.MISC, RItems.SOUL_STEEL_INGOT, 9)
+                        .group("soul_steel_ingot")
+                        .requires(RBlocks.SOUL_STEEL_BLOCK)
+                        .unlockedBy("has_material", has(RItems.SOUL_STEEL_INGOT))
+                        .save(output, getSimpleRecipeName(RItems.SOUL_STEEL_INGOT) + "_from_" + getSimpleRecipeName(RItems.SOUL_STEEL_BLOCK));
 
                 shaped(RecipeCategory.BUILDING_BLOCKS, Blocks.GRASS_BLOCK)
                         .pattern("M")
