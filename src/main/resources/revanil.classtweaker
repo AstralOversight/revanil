@@ -1,5 +1,20 @@
 classTweaker v1 official
 
+accessible field net/minecraft/client/gui/screens/inventory/AnvilScreen ERROR_SPRITE Lnet/minecraft/resources/Identifier;
+accessible field net/minecraft/client/gui/screens/inventory/AnvilScreen name Lnet/minecraft/client/gui/components/EditBox;
+accessible method net/minecraft/client/gui/screens/inventory/AnvilScreen onNameChanged (Ljava/lang/String;)V
+
+accessible method net/minecraft/client/gui/screens/Screen addRenderableWidget (Lnet/minecraft/client/gui/components/events/GuiEventListener;)Lnet/minecraft/client/gui/components/events/GuiEventListener;
+
+accessible field net/minecraft/world/inventory/AnvilMenu cost Lnet/minecraft/world/inventory/DataSlot;
+accessible field net/minecraft/world/inventory/AnvilMenu itemName Ljava/lang/String;
+accessible field net/minecraft/world/inventory/AnvilMenu onlyRenaming Z
+accessible field net/minecraft/world/inventory/AnvilMenu repairItemCountCost I
+
+accessible field net/minecraft/world/inventory/ItemCombinerMenu inputSlots Lnet/minecraft/world/Container;
+accessible field net/minecraft/world/inventory/ItemCombinerMenu player Lnet/minecraft/world/entity/player/Player;
+accessible field net/minecraft/world/inventory/ItemCombinerMenu resultSlots Lnet/minecraft/world/inventory/ResultContainer;
+
 accessible method net/minecraft/world/item/consume_effects/ConsumeEffect$Type register (Ljava/lang/String;Lcom/mojang/serialization/MapCodec;Lnet/minecraft/network/codec/StreamCodec;)Lnet/minecraft/world/item/consume_effects/ConsumeEffect$Type;
 
 accessible method net/minecraft/world/item/FireChargeItem playSound (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V
