@@ -17,7 +17,6 @@
     "IceBlockMixin",
     "ItemEntityMixin",
     "ItemMixin",
-    "JsonDataLoaderMixin",
     "PlayerMixin",
     "RespawnAnchorBlockMixin",
     "SnowLayerBlockMixin",

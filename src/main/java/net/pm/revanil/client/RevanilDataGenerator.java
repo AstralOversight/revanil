@@ -22,6 +22,7 @@ public class RevanilDataGenerator implements DataGeneratorEntrypoint {
         pack.addProvider(Lang::new);
         pack.addProvider(Models::new);
         pack.addProvider(Recipes::new);
+        pack.addProvider(VORecipes::new);
     }
 
     @Override

@@ -5,12 +5,8 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeProvider;
-import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
-import net.minecraft.data.recipes.SmithingTransformRecipeBuilder;
+import net.minecraft.data.recipes.*;
 import net.minecraft.data.worldgen.BootstrapContext;
-import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
@@ -95,15 +91,19 @@ public class Recipes extends FabricRecipeProvider {
                 genUpgradeTemplate(RItems.IRON_UPGRADE_SMITHING_TEMPLATE, Items.IRON_INGOT, Blocks.IRON_BLOCK.asItem(), Items.LEATHER);
                 genUpgradeTemplate(RItems.GOLD_UPGRADE_SMITHING_TEMPLATE, Items.GOLD_INGOT, Blocks.GOLD_BLOCK.asItem(), Items.LEATHER);
                 genUpgradeTemplate(RItems.DIAMOND_UPGRADE_SMITHING_TEMPLATE, Items.DIAMOND, Blocks.DIAMOND_BLOCK.asItem(), Items.IRON_INGOT);
-                //TODO: Probably change this recipe later
-                genUpgradeTemplate(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE, Items.NETHERITE_SCRAP, Items.NETHERITE_INGOT, Items.GOLD_INGOT);
+                shaped(RecipeCategory.TOOLS, Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE)
+                        .pattern("OMO")
+                        .pattern("MXM")
+                        .pattern("OMO")
+                        .define('O', Items.GOLD_INGOT)
+                        .define('M', Items.NETHERITE_INGOT)
+                        .define('X', Blocks.NETHERITE_BLOCK)
+                        .group(BuiltInRegistries.ITEM.getKey(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE.asItem()).toString())
+                        .unlockedBy("has_material", has(Items.NETHERITE_INGOT))
+                        .save(output, getSimpleRecipeName(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE)+"_core");
 
                 //Upgrade template usages & new recycling
                 mapUpgrades();
-                genSmithing(RItems.IRON_UPGRADE_SMITHING_TEMPLATE, IRON_UPGRADE, net.minecraft.tags.ItemTags.IRON_TOOL_MATERIALS, Items.IRON_INGOT, true);
-                genSmithing(RItems.GOLD_UPGRADE_SMITHING_TEMPLATE, GOLD_UPGRADE, net.minecraft.tags.ItemTags.GOLD_TOOL_MATERIALS, Items.GOLD_INGOT, true);
-                genSmithing(RItems.DIAMOND_UPGRADE_SMITHING_TEMPLATE, DIAMOND_UPGRADE, ItemTags.DIAMOND_TOOL_MATERIALS, Items.DIAMOND, false);
-                genSmithing(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE, NETHERITE_UPGRADE, ItemTags.NETHERITE_TOOL_MATERIALS, Items.NETHERITE_INGOT, true);
 
                 // Copper Horse & Nautilus Armour
                 shaped(RecipeCategory.TOOLS, Items.COPPER_HORSE_ARMOR)
@@ -134,14 +134,6 @@ public class Recipes extends FabricRecipeProvider {
                         .define('M', Blocks.SHORT_GRASS)
                         .define('#', Blocks.DIRT)
                         .unlockedBy("has_material", has(Blocks.SHORT_GRASS))
-                        .save(output);
-
-                shaped(RecipeCategory.REDSTONE, Blocks.TNT)
-                        .pattern("G#")
-                        .pattern("#G")
-                        .define('G', Items.GUNPOWDER)
-                        .define('#', ItemTags.SAND)
-                        .unlockedBy("has_material", has(Items.GUNPOWDER))
                         .save(output);
             }
 
