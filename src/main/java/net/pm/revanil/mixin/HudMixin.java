@@ -19,7 +19,7 @@ public class HudMixin {
     }
 
     // FIXME: Seemingly doesn't work as I think the timer is server-side only...
-    @ModifyArg(method = "extractFood", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/GuiGraphicsExtractor;blitSprite(Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIII)V"), index = 3)
+    @ModifyArg(method = "extractFood", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/GuiGraphicsExtractor;blitSprite(Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/resources/Identifier;IIII)V"), index = 3)
     private static int healingWiggle(int y, @Local(name = "yLineBase", argsOnly = true) int yLineBase) {//, @Local(name = "player", argsOnly = true) Player player, @Local(name = "i") int i) {
         return yLineBase;// - (player.getFoodData().tickTimer / 8 == (9-i) && player.getFoodData().tickTimer != 0 ? 3 : 0);
     }

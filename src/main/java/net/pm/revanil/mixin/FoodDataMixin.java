@@ -28,7 +28,7 @@ public class FoodDataMixin {
         ServerLevel level = player.level();
         boolean naturalRegen = level.getGameRules().get(GameRules.NATURAL_HEALTH_REGENERATION);
         int hunger = player.getEffect(MobEffects.HUNGER) == null ? 0: player.getEffect(MobEffects.HUNGER).getAmplifier() + 1;
-        if (naturalRegen && player.isHurt() && ((FoodData)(Object)this).getFoodLevel() >= hunger+1) {
+        if (naturalRegen && player.canHealNaturally() && ((FoodData)(Object)this).getFoodLevel() >= hunger+1) {
             ++((FoodData)(Object)this).tickTimer;
 
             int timeUntilHeal = healingTime >> hunger > 0 ? healingTime >> hunger : 1;
