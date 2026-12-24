@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 4,
+  "anvil_cost": 2,
   "description": {
     "translate": "enchantment.minecraft.depth_strider"
   },
@@ -17,15 +17,15 @@
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/boots",
+  "exclusive_set": "#revanil:exclusive_set/infer",
   "max_cost": {
-    "base": 25,
-    "per_level_above_first": 10
+    "base": 8,
+    "per_level_above_first": 4
   },
   "max_level": 3,
   "min_cost": {
-    "base": 10,
-    "per_level_above_first": 10
+    "base": 8,
+    "per_level_above_first": 4
   },
   "slots": [
     "feet"

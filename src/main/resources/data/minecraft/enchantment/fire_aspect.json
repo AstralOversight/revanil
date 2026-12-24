@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 4,
+  "anvil_cost": 2,
   "description": {
     "translate": "enchantment.minecraft.fire_aspect"
   },
@@ -25,14 +25,15 @@
       }
     ]
   },
+  "exclusive_set": "#revanil:exclusive_set/infer",
   "max_cost": {
-    "base": 60,
-    "per_level_above_first": 20
+    "base": 8,
+    "per_level_above_first": 4
   },
-  "max_level": 2,
+  "max_level": 3,
   "min_cost": {
-    "base": 10,
-    "per_level_above_first": 20
+    "base": 8,
+    "per_level_above_first": 4
   },
   "primary_items": "#minecraft:enchantable/melee_weapon",
   "slots": [

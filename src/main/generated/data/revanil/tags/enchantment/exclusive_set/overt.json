@@ -1,0 +1,26 @@
+{
+  "values": [
+    "minecraft:punch",
+    "minecraft:breach",
+    "minecraft:density",
+    "minecraft:efficiency",
+    "minecraft:fortune",
+    "minecraft:infinity",
+    "minecraft:knockback",
+    "minecraft:loyalty",
+    "minecraft:luck_of_the_sea",
+    "minecraft:lunge",
+    "minecraft:lure",
+    "minecraft:multishot",
+    "minecraft:piercing",
+    "minecraft:power",
+    "minecraft:protection",
+    "minecraft:quick_charge",
+    "minecraft:riptide",
+    "minecraft:sharpness",
+    "minecraft:silk_touch",
+    "minecraft:sweeping_edge",
+    "minecraft:thorns",
+    "minecraft:wind_burst"
+  ]
+}

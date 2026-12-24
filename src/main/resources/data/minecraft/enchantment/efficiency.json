@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 1,
+  "anvil_cost": 8,
   "description": {
     "translate": "enchantment.minecraft.efficiency"
   },
@@ -8,7 +8,7 @@
       {
         "amount": {
           "type": "minecraft:levels_squared",
-          "added": 1.0
+          "added": 8.0
         },
         "attribute": "minecraft:mining_efficiency",
         "id": "minecraft:enchantment.efficiency",
@@ -16,14 +16,15 @@
       }
     ]
   },
+  "exclusive_set": "#revanil:exclusive_set/overt",
   "max_cost": {
-    "base": 51,
-    "per_level_above_first": 10
+    "base": 16,
+    "per_level_above_first": 0
   },
-  "max_level": 5,
+  "max_level": 1,
   "min_cost": {
-    "base": 1,
-    "per_level_above_first": 10
+    "base": 6,
+    "per_level_above_first": 0
   },
   "slots": [
     "mainhand"

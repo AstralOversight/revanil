@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 4,
+  "anvil_cost": 2,
   "description": {
     "translate": "enchantment.minecraft.respiration"
   },
@@ -17,14 +17,15 @@
       }
     ]
   },
+  "exclusive_set": "#revanil:exclusive_set/infer",
   "max_cost": {
-    "base": 40,
-    "per_level_above_first": 10
+    "base": 8,
+    "per_level_above_first": 4
   },
   "max_level": 3,
   "min_cost": {
-    "base": 10,
-    "per_level_above_first": 10
+    "base": 8,
+    "per_level_above_first": 4
   },
   "slots": [
     "head"

@@ -10,26 +10,26 @@
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 1.0,
+            "base": 5.0,
             "per_level_above_first": 1.0
           }
         }
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/crossbow",
+  "exclusive_set": "#revanil:exclusive_set/overt",
   "max_cost": {
-    "base": 50,
+    "base": 16,
     "per_level_above_first": 0
   },
-  "max_level": 4,
+  "max_level": 1,
   "min_cost": {
-    "base": 1,
-    "per_level_above_first": 10
+    "base": 16,
+    "per_level_above_first": 0
   },
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#minecraft:enchantable/crossbow",
+  "supported_items": "#revanil:enchantable/ranged",
   "weight": 10
 }

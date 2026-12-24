@@ -1,0 +1,21 @@
+{
+  "values": [
+    "minecraft:feather_falling",
+    "minecraft:aqua_affinity",
+    "minecraft:bane_of_arthropods",
+    "minecraft:blast_protection",
+    "minecraft:channeling",
+    "minecraft:depth_strider",
+    "minecraft:fire_aspect",
+    "minecraft:fire_protection",
+    "minecraft:flame",
+    "minecraft:frost_walker",
+    "minecraft:impaling",
+    "minecraft:projectile_protection",
+    "minecraft:respiration",
+    "minecraft:smite",
+    "minecraft:soul_speed",
+    "minecraft:swift_sneak",
+    "minecraft:looting"
+  ]
+}

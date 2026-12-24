@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 1,
+  "anvil_cost": 8,
   "description": {
     "translate": "enchantment.minecraft.protection"
   },
@@ -28,15 +28,15 @@
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/armor",
+  "exclusive_set": "#revanil:exclusive_set/overt",
   "max_cost": {
-    "base": 12,
-    "per_level_above_first": 11
+    "base": 16,
+    "per_level_above_first": 0
   },
-  "max_level": 4,
+  "max_level": 1,
   "min_cost": {
-    "base": 1,
-    "per_level_above_first": 11
+    "base": 16,
+    "per_level_above_first": 0
   },
   "slots": [
     "armor"

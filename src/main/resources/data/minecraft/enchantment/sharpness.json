@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 1,
+  "anvil_cost": 8,
   "description": {
     "translate": "enchantment.minecraft.sharpness"
   },
@@ -10,27 +10,27 @@
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 1.0,
+            "base": 2.0,
             "per_level_above_first": 0.5
           }
         }
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/damage",
+  "exclusive_set": "#revanil:exclusive_set/overt",
   "max_cost": {
-    "base": 21,
-    "per_level_above_first": 11
+    "base": 16,
+    "per_level_above_first": 0
   },
-  "max_level": 5,
+  "max_level": 1,
   "min_cost": {
-    "base": 1,
-    "per_level_above_first": 11
+    "base": 16,
+    "per_level_above_first": 0
   },
   "primary_items": "#minecraft:enchantable/melee_weapon",
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#minecraft:enchantable/sharp_weapon",
+  "supported_items": "#minecraft:enchantable/melee_weapon",
   "weight": 10
 }

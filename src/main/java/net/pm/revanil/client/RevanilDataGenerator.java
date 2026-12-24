@@ -18,6 +18,7 @@ public class RevanilDataGenerator implements DataGeneratorEntrypoint {
         pack.addProvider(RBlockLoot::new);
         pack.addProvider(RBlockTags::new);
         pack.addProvider(DynamicRegistries::new);
+        pack.addProvider(REnchantmentTags::new);
         pack.addProvider(RItemTags::new);
         pack.addProvider(Lang::new);
         pack.addProvider(Models::new);

@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 4,
+  "anvil_cost": 8,
   "description": {
     "translate": "enchantment.minecraft.sweeping_edge"
   },
@@ -25,14 +25,15 @@
       }
     ]
   },
+  "exclusive_set": "#revanil:exclusive_set/overt",
   "max_cost": {
-    "base": 20,
-    "per_level_above_first": 9
+    "base": 16,
+    "per_level_above_first": 0
   },
-  "max_level": 3,
+  "max_level": 1,
   "min_cost": {
-    "base": 5,
-    "per_level_above_first": 9
+    "base": 16,
+    "per_level_above_first": 0
   },
   "slots": [
     "mainhand"

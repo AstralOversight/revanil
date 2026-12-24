@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 8,
+  "anvil_cost": 2,
   "description": {
     "translate": "enchantment.minecraft.soul_speed"
   },
@@ -237,14 +237,15 @@
       }
     ]
   },
+  "exclusive_set": "#revanil:exclusive_set/infer",
   "max_cost": {
-    "base": 25,
-    "per_level_above_first": 10
+    "base": 8,
+    "per_level_above_first": 4
   },
   "max_level": 3,
   "min_cost": {
-    "base": 10,
-    "per_level_above_first": 10
+    "base": 8,
+    "per_level_above_first": 4
   },
   "slots": [
     "feet"

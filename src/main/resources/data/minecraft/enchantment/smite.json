@@ -24,15 +24,15 @@
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/damage",
+  "exclusive_set": "#revanil:exclusive_set/infer",
   "max_cost": {
-    "base": 25,
-    "per_level_above_first": 8
+    "base": 8,
+    "per_level_above_first": 4
   },
-  "max_level": 5,
+  "max_level": 3,
   "min_cost": {
-    "base": 5,
-    "per_level_above_first": 8
+    "base": 8,
+    "per_level_above_first": 4
   },
   "primary_items": "#minecraft:enchantable/melee_weapon",
   "slots": [

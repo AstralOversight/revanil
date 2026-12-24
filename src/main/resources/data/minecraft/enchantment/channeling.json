@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 8,
+  "anvil_cost": 2,
   "description": {
     "translate": "enchantment.minecraft.channeling"
   },
@@ -95,14 +95,15 @@
       }
     ]
   },
+  "exclusive_set": "#revanil:exclusive_set/infer",
   "max_cost": {
-    "base": 50,
-    "per_level_above_first": 0
+    "base": 8,
+    "per_level_above_first": 4
   },
-  "max_level": 1,
+  "max_level": 3,
   "min_cost": {
-    "base": 25,
-    "per_level_above_first": 0
+    "base": 8,
+    "per_level_above_first": 4
   },
   "slots": [
     "mainhand"

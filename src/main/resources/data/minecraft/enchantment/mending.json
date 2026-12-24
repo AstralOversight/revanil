@@ -13,14 +13,15 @@
       }
     ]
   },
+  "exclusive_set": "#revanil:exclusive_set/anhil",
   "max_cost": {
-    "base": 75,
-    "per_level_above_first": 25
+    "base": 8,
+    "per_level_above_first": 0
   },
   "max_level": 1,
   "min_cost": {
-    "base": 25,
-    "per_level_above_first": 25
+    "base": 8,
+    "per_level_above_first": 0
   },
   "slots": [
     "any"

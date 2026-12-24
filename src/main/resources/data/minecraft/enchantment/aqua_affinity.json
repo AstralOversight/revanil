@@ -1,5 +1,5 @@
 {
-  "anvil_cost": 4,
+  "anvil_cost": 2,
   "description": {
     "translate": "enchantment.minecraft.aqua_affinity"
   },
@@ -17,18 +17,19 @@
       }
     ]
   },
+  "exclusive_set": "#revanil:exclusive_set/infer",
   "max_cost": {
-    "base": 41,
-    "per_level_above_first": 0
+    "base": 8,
+    "per_level_above_first": 4
   },
-  "max_level": 1,
+  "max_level": 3,
   "min_cost": {
-    "base": 1,
-    "per_level_above_first": 0
+    "base": 8,
+    "per_level_above_first": 4
   },
   "slots": [
-    "head"
+    "legs"
   ],
-  "supported_items": "#minecraft:enchantable/head_armor",
+  "supported_items": "#minecraft:enchantable/leg_armor",
   "weight": 2
 }
