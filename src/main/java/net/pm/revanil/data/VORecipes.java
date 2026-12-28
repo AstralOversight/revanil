@@ -116,6 +116,55 @@ public class VORecipes extends FabricRecipeProvider {
                         .define('#', ItemTags.SAND)
                         .unlockedBy("has_material", has(Items.GUNPOWDER))
                         .save(output);
+
+                shaped(RecipeCategory.TOOLS, Items.STONE_AXE)
+                        .pattern("FF")
+                        .pattern("FS")
+                        .pattern(" S")
+                        .define('F', Items.FLINT)
+                        .define('S', Items.STICK)
+                        .unlockedBy("has_material", has(Items.FLINT))
+                        .save(output);
+                shaped(RecipeCategory.TOOLS, Items.STONE_HOE)
+                        .pattern("FF")
+                        .pattern(" S")
+                        .pattern(" S")
+                        .define('F', Items.FLINT)
+                        .define('S', Items.STICK)
+                        .unlockedBy("has_material", has(Items.FLINT))
+                        .save(output);
+                shaped(RecipeCategory.TOOLS, Items.STONE_PICKAXE)
+                        .pattern("FFF")
+                        .pattern(" S ")
+                        .pattern(" S ")
+                        .define('F', Items.FLINT)
+                        .define('S', Items.STICK)
+                        .unlockedBy("has_material", has(Items.FLINT))
+                        .save(output);
+                shaped(RecipeCategory.TOOLS, Items.STONE_SHOVEL)
+                        .pattern("F")
+                        .pattern("S")
+                        .pattern("S")
+                        .define('F', Items.FLINT)
+                        .define('S', Items.STICK)
+                        .unlockedBy("has_material", has(Items.FLINT))
+                        .save(output);
+                shaped(RecipeCategory.TOOLS, Items.STONE_SWORD)
+                        .pattern("F")
+                        .pattern("F")
+                        .pattern("S")
+                        .define('F', Items.FLINT)
+                        .define('S', Items.STICK)
+                        .unlockedBy("has_material", has(Items.FLINT))
+                        .save(output);
+                shaped(RecipeCategory.TOOLS, Items.STONE_SPEAR)
+                        .pattern("  F")
+                        .pattern(" S ")
+                        .pattern("S  ")
+                        .define('F', Items.FLINT)
+                        .define('S', Items.STICK)
+                        .unlockedBy("has_material", has(Items.FLINT))
+                        .save(output);
             }
 
             public void genSmithing(Item template, Map<Item, Item> upgrades, TagKey<Item> material, Item matRep, boolean reduce, boolean appendSmithing) {

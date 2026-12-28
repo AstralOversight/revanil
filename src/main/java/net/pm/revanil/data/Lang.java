@@ -48,8 +48,6 @@ public class Lang extends FabricLanguageProvider {
         translationBuilder.add(DIAMOND_UPGRADE_BASE_SLOT_DESCRIPTION, "Add diamond armor, weapon, or tool");
         translationBuilder.add(DIAMOND_UPGRADE_INGREDIENTS, "Diamond");
 
-        translationBuilder.add("item.minecraft.smithing_template.netherite_upgrade.applies_to", "Gold Equipment");
-
         translationBuilder.add(RBlocks.MALACHITE_BLOCK, "Malachite Block");
         translationBuilder.add(RItems.MALACHITE_CHUNK, "Malachite Chunk");
         translationBuilder.add(RBlocks.HEMATITE_BLOCK, "Hematite Block");
